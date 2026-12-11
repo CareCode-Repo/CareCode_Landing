@@ -61,7 +61,7 @@ export default function IntroNav(): ReactNode {
           onClick={() => setOpen((v) => !v)}
           aria-expanded={open}
           aria-controls="site-menu"
-          className="md:hidden"
+          className="-mr-3 inline-flex min-h-11 items-center px-3 md:hidden"
           style={{ color: 'var(--fg-soft)' }}
         >
           <span className="label">{open ? '닫기' : '메뉴'}</span>

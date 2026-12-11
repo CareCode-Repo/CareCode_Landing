@@ -299,7 +299,7 @@ body:has(.yr-sky) > footer {
   margin-left: 8px;
   font-size: 0.8125rem;
   font-weight: 500;
-  color: var(--muted);
+  color: var(--fg-soft);
 }
 
 .yr-body {
@@ -442,7 +442,7 @@ body:has(.yr-sky) > footer {
 .yr-hint {
   margin-top: 22px;
   font-size: 0.8125rem;
-  color: var(--muted);
+  color: var(--fg-soft);
 }
 
 /* ============================================================
@@ -632,7 +632,7 @@ body:has(.yr-sky) > footer {
 }
 
 .yr-ledger__a {
-  color: var(--muted);
+  color: var(--fg-soft);
 }
 
 .yr-ledger__b {

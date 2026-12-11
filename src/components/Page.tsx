@@ -79,7 +79,7 @@ export function Figure({
 }): ReactNode {
   return (
     <div className="rounded-2xl p-5" style={{ backgroundColor: 'var(--surface)' }}>
-      <p className="figure text-[1.75rem] leading-none" style={{ color: muted ? 'var(--muted)' : 'var(--fg)' }}>
+      <p className="figure text-[1.75rem] leading-none" style={{ color: muted ? 'var(--fg-soft)' : 'var(--fg)' }}>
         {value}
         {unit && (
           <span className="ml-1 text-[0.9rem] font-medium" style={{ color: 'var(--fg-soft)' }}>
