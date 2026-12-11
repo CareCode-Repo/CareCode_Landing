@@ -67,7 +67,7 @@ export default function MonthTimeline(): ReactNode {
           <span
             key={tick}
             className="figure text-[0.6875rem]"
-            style={{ color: 'var(--muted)' }}
+            style={{ color: 'var(--fg-soft)' }}
           >
             {tick}
           </span>
@@ -82,7 +82,7 @@ export default function MonthTimeline(): ReactNode {
 
           const tone = row.active ? 'var(--brand)' : row.claimable ? 'var(--alert)' : 'var(--muted)'
           /* 막대(면)는 밝은 색, 글자는 흰 바탕에서 읽히는 짙은 색 */
-          const ink = row.active ? 'var(--brand-deep)' : row.claimable ? 'var(--alert-deep)' : 'var(--muted)'
+          const ink = row.active ? 'var(--brand-deep)' : row.claimable ? 'var(--alert-deep)' : 'var(--fg-soft)'
 
           return (
             <li
@@ -131,7 +131,7 @@ export default function MonthTimeline(): ReactNode {
                 ) : row.passed ? (
                   '기간이 지났습니다'
                 ) : (
-                  <span style={{ color: 'var(--muted)' }}>아직 대상 아님</span>
+                  <span style={{ color: 'var(--fg-soft)' }}>아직 대상 아님</span>
                 )}
               </span>
             </li>
@@ -155,7 +155,7 @@ export default function MonthTimeline(): ReactNode {
         {expiredCount > 0 && (
           <>
             {' '}
-            <span style={{ color: 'var(--muted)' }}>{expiredCount}건</span>은 이미 신청 기회가
+            <span style={{ color: 'var(--fg-soft)' }}>{expiredCount}건</span>은 이미 신청 기회가
             지났습니다.
           </>
         )}

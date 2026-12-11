@@ -21,7 +21,7 @@ export default function VacancyNotice(): ReactNode {
           <span className="text-[0.8125rem] font-semibold" style={{ color: 'var(--fg-soft)' }}>
             맘편한 · 시설 알림
           </span>
-          <span className="ml-auto text-[0.75rem]" style={{ color: 'var(--muted)' }}>
+          <span className="ml-auto text-[0.75rem]" style={{ color: 'var(--fg-soft)' }}>
             09:30
           </span>
         </div>

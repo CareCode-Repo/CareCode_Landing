@@ -61,7 +61,7 @@ export default function DataPage(): ReactNode {
                   </td>
                   <td
                     className="figure py-4 text-right text-[0.8125rem]"
-                    style={{ color: 'var(--muted)' }}
+                    style={{ color: 'var(--fg-soft)' }}
                   >
                     {s.format}
                   </td>
@@ -81,7 +81,7 @@ export default function DataPage(): ReactNode {
         </p>
 
         {/* 이 사이트는 근거 없는 숫자를 쓰지 않겠다고 말한다. 그러면 언제 잰 값인지도 말해야 한다. */}
-        <p className="mt-3 max-w-2xl text-[0.9rem] leading-[1.85]" style={{ color: 'var(--muted)' }}>
+        <p className="mt-3 max-w-2xl text-[0.9rem] leading-[1.85]" style={{ color: 'var(--fg-soft)' }}>
           위 수집량은 {MEASURED_LABEL} 실측값입니다. 매주 새로 받아 오므로 지금 수치와 다를 수
           있습니다.
         </p>

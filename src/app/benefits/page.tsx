@@ -74,11 +74,11 @@ export default function BenefitsPage(): ReactNode {
         <div className="mt-8 flex flex-wrap items-center gap-5">
           <span
             className="figure text-[1.5rem]"
-            style={{ color: 'var(--muted)', textDecoration: 'line-through' }}
+            style={{ color: 'var(--fg-soft)', textDecoration: 'line-through' }}
           >
             295,068,000원
           </span>
-          <span aria-hidden="true" style={{ color: 'var(--muted)' }}>
+          <span aria-hidden="true" style={{ color: 'var(--fg-soft)' }}>
             →
           </span>
           <span className="figure text-[1.75rem]" style={{ color: 'var(--brand-deep)' }}>
